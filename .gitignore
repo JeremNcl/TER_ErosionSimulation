@@ -1,3 +1,14 @@
 .vscode
 build/
 hydraulic_erosion/build/
+
+# Fichiers intermédiaires LaTeX
+compte_rendu/*.aux
+compte_rendu/*.fdb_latexmk
+compte_rendu/*.fls
+compte_rendu/*.lof
+compte_rendu/*.log
+compte_rendu/*.lot
+compte_rendu/*.out
+compte_rendu/*.synctex.gz
+compte_rendu/*.toc
